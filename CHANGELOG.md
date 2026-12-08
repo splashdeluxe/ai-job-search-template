@@ -9,6 +9,10 @@ All notable changes to this template, newest first. The format follows Keep a Ch
 - Sources: regional boards added to `04-sources.md` (Arbeitsagentur, MyCareersFuture, Jobstreet / SEEK with the bare-host note, Welcome to the Jungle, JustJoin.it, Landing.jobs), plus a note that Glints cannot be used as a feed.
 - Apply: on Lever, the agent now attempts the submit itself. The owner steps in only when a human-verification check genuinely blocks it.
 
+- Docs for agents: `llms.txt` at the repo root (and a copy under `docs/`) summarises the whole system for coding agents; the README links it next to the one-pager.
+- Demo: film posters for the three demo runs under `assets/posters/`, linked from the README walkthrough table.
+- Funding: `.github/FUNDING.yml` points GitHub Sponsors at the author and Ko-fi at nils_effmert, matching the Support section in the README.
+
 ## v1.0 - 2026-11-02
 
 First public release.
