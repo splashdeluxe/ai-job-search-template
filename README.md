@@ -123,6 +123,7 @@ flowchart LR
 | `/outcome` | Staying true | Records results, archives what you sent, sends feedback asks |
 | `/follow-up` | Chasing silence | One polite nudge for applications with no reply, after checking mail and the live posting |
 | `/gmail-sync` | Catching replies | Proposes status updates from signals in your mail, you approve each one |
+| `/briefing` | Knowing yesterday | Mail sync first, then found, applied, rejected with reasons grouped, and the pattern if one is forming |
 | `/upskill` | Closing gaps | Turns recurring gaps from rejections into a short learning plan |
 | `/html-report` | Looking offline | Exports your dashboard and world map as one file you can open anywhere |
 
