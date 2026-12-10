@@ -4,6 +4,8 @@ All notable changes to this template, newest first. The format follows Keep a Ch
 
 ## Unreleased
 
+- Docs catch-up: the `/talent-pool` command (joining talent pools cheaply and tracking them until a live seat opens) is now listed in the README command table and recorded here; the command file itself shipped earlier without either entry.
+
 - Follow-up: new `/follow-up` command — one polite nudge for applications with no reply, after checking mail and the live posting first; listed in the README command table.
 - Tools: `tools/check-links.py`, a relative-link checker for the repo's markdown, so a renamed file cannot silently break the references between README, commands and standards.
 - Examples: a worked `/outcome` example (Alex Rivera) under `examples/`, showing three applications after the replies land.
